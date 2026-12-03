@@ -35,6 +35,7 @@ def part2(data):
         for x, value in enumerate(row)
         if value == "#"
     ]
+    coord_set = set(coords)
     coord_combos = list(combinations(coords, 2))
     squares = 0
     for combo in coord_combos:
@@ -43,9 +44,9 @@ def part2(data):
         dy = b[1] - a[1]
         c = (b[0] - dy, b[1] + dx)
         d = (a[0] - dy, a[1] + dx)
-        if c in coords and d in coords:
+        if c in coord_set and d in coord_set:
             squares += 1
-    return squares / 2
+    return squares // 2
 
 
 def main() -> None:
