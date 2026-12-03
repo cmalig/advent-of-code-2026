@@ -1,7 +1,6 @@
 from pathlib import Path
 
-import pytest
-
+# import pytest
 from .solution import parse, part1, part2
 
 EXAMPLE = (Path(__file__).parent / "example.txt").read_text()
