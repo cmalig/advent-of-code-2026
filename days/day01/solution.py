@@ -1,18 +1,27 @@
 """Advent of Code 2026 - Day 1."""
 
+from collections import Counter
+from functools import reduce
+from operator import mul
 from pathlib import Path
 
 
 def parse(text: str):
-    raise NotImplementedError
+    return [int(line) for line in text.splitlines() if line.strip()]
 
 
 def part1(data):
-    raise NotImplementedError
+    counts = Counter(data)
+    most_common = counts.most_common(3)
+    most_common_keys = [a[0] for a in most_common]
+    return reduce(mul, most_common_keys, 1)
 
 
 def part2(data):
-    raise NotImplementedError
+    counts = Counter(data)
+    most_common = counts.most_common()
+    least_common_keys = [a[0] for a in most_common[-3:]]
+    return reduce(mul, least_common_keys, 1)
 
 
 def main() -> None:
