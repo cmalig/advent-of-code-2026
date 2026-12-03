@@ -1,7 +1,7 @@
 [project]
 name = "advent-of-code-2026"
 version = "0.1.0"
-description = "Add your description here"
+description = "Advent of Code 2026 solutions and helper CLI"
 readme = "README.md"
 authors = [{ name = "Con", email = "cmaligeorges@gmail.com" }]
 requires-python = ">=3.12"
