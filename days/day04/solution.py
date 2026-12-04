@@ -21,7 +21,7 @@ def part1(data):
         for f in range(1, b_length):
             chunks = wrap(barcode, width=f)
             chunks[-1] = chunks[-1].ljust(f, "?")
-            chunk_combos = list(combinations(chunks, 2))
+            chunk_combos = combinations(chunks, 2)
             matched = True
             for combo in chunk_combos:
                 if not match(combo[0], combo[1]):
@@ -48,7 +48,7 @@ def part2(data):
     for f in range(start, b_length):
         chunks = wrap(barcode, width=f)
         chunks[-1] = chunks[-1].ljust(f, "?")
-        chunk_combos = list(combinations(chunks, 2))
+        chunk_combos = combinations(chunks, 2)
         matched = True
         for combo in chunk_combos:
             if not match(combo[0], combo[1]):
