@@ -1,7 +1,8 @@
-import httpx
 from datetime import datetime
-from zoneinfo import ZoneInfo
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import httpx
 
 from .config import day_dir, get_session, get_year
 

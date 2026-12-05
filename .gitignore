@@ -12,3 +12,4 @@ wheels/
 # Project stuff
 .env
 days/*/input.txt
+.pytest_cache/
